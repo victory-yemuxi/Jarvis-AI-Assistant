@@ -1,0 +1,10 @@
+opencv-python
+mediapipe
+pyautogui
+pywin32
+openai
+vosk
+pyaudio
+edge-tts
+pygame
+numpy
